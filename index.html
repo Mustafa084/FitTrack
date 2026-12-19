@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack - Workout Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+ 
+<body>
+ 
+    <header>
+        <div>
+            <h1>FitTrack<span>.</span></h1>
+            <p> Workout Manager</p>
+        </div>
+    </header>
+ 
+    <main>
+ 
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">MEIN FITNESS-DASHBOARD</p>
+                <h2>Trainingsplan</h2>
+                <p>You vs. You</p>
+            </div>
+        </section>
+ 
+        <section class="dashboard">
+ 
+            <div class="card">
+                <p>Trainingstage</p>
+                <h3 id="dayCount">3</h3>
+                <span>Pro Woche geplant</span>
+            </div>
+ 
+            <div class="card">
+                <p>Übungen insgesamt</p>
+                <h3 id="exerciseCount">0</h3>
+                <span>In deinem Trainingsplan</span>
+            </div>
+ 
+            <div class="card">
+                <p>Erledigte Übungen</p>
+                <h3 id="completedCount">0</h3>
+                <span>Diese Woche</span>
+            </div>
+ 
+        </section>
+ 
+        <section class="plan-section">
+ 
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WOCHENPLAN</p>
+                    <h2>Meine Workouts</h2>
+                </div>
+ 
+                <button id="resetWeekButton" class="reset-button">
+                    Woche zurücksetzen
+                </button>
+            </div>
+ 
+            <div id="workoutContainer" class="workout-grid">
+            </div>
+ 
+        </section>
+ 
+        <footer>
+            <p>FitTrack © 2026 · Train smart. Stay consistent.</p>
+        </footer>
+ 
+    </main>
+ 
+</body>
+</html>
